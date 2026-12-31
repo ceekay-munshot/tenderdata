@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T05:55:52.399Z",
-  "durationMs": 20254,
+  "fetchedAt": "2026-12-31T16:13:47.928Z",
+  "durationMs": 22002,
   "ok": true,
   "sortMode": "value",
-  "apiCalls": 22,
-  "totalScanned": 1100,
-  "relevantCount": 1035,
+  "apiCalls": 23,
+  "totalScanned": 1150,
+  "relevantCount": 1060,
   "tenders": [
     {
       "tenderId": "c89d249a-29c6-4a89-ab7b-cceceea35a72",
@@ -1131,20 +1131,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "0f113f96-ee0e-4af1-b8e4-5cd2c7b43186",
-      "refNo": "ca41abe6-9313-330d-8c5c-da7c0ea74f83",
-      "title": "Purchase Of Standard And Specialist Vehicles 2",
-      "buyer": "Crown Commercial Service",
-      "value": 22200000000,
-      "bidDeadline": "2027-01-01T18:30:00.000Z",
-      "postedAt": "2026-01-01T18:30:00.000Z",
-      "sectorNames": [
-        "Automobiles and Auto Parts"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/crown-commercial-service/detail-0f113f96-ee0e-4af1-b8e4-5cd2c7b43186",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "e7678d2d-70b2-49a0-9395-684f289f2c9f",
       "refNo": "9fbda74e-3cdc-3831-80b3-808082a814ce",
       "title": "Purchase Of Standard And Specialist Vehicles 2",
@@ -1156,6 +1142,20 @@
         "Automobiles and Auto Parts"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/crown-commercial-service/detail-e7678d2d-70b2-49a0-9395-684f289f2c9f",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "0f113f96-ee0e-4af1-b8e4-5cd2c7b43186",
+      "refNo": "ca41abe6-9313-330d-8c5c-da7c0ea74f83",
+      "title": "Purchase Of Standard And Specialist Vehicles 2",
+      "buyer": "Crown Commercial Service",
+      "value": 22200000000,
+      "bidDeadline": "2027-01-01T18:30:00.000Z",
+      "postedAt": "2026-01-01T18:30:00.000Z",
+      "sectorNames": [
+        "Automobiles and Auto Parts"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/crown-commercial-service/detail-0f113f96-ee0e-4af1-b8e4-5cd2c7b43186",
       "matchedKeywords": []
     },
     {
@@ -1555,7 +1555,7 @@
       "state": "Rajasthan",
       "value": 16000000000,
       "emd": 320000000,
-      "bidDeadline": "2027-01-05T08:30:00.000Z",
+      "bidDeadline": "2027-01-25T08:30:00.000Z",
       "postedAt": "2026-11-16T10:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas"
@@ -1778,7 +1778,7 @@
       "state": "Haryana",
       "value": 14220000000,
       "emd": 2000000,
-      "bidDeadline": "2026-12-31T09:45:00.000Z",
+      "bidDeadline": "2027-01-14T06:30:00.000Z",
       "postedAt": "2026-12-10T09:45:00.000Z",
       "sectorNames": [
         "Other Consultancy Services",
@@ -2308,7 +2308,7 @@
       "state": "Delhi",
       "value": 11006900000,
       "emd": 110100000,
-      "bidDeadline": "2027-01-05T05:30:00.000Z",
+      "bidDeadline": "2027-01-15T05:30:00.000Z",
       "postedAt": "2026-07-24T13:00:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -3156,7 +3156,7 @@
       "state": "Gujarat",
       "value": 8344700000,
       "emd": 83500000,
-      "bidDeadline": "2027-01-04T05:30:00.000Z",
+      "bidDeadline": "2027-01-11T05:30:00.000Z",
       "postedAt": "2026-08-13T03:30:00.000Z",
       "sectorNames": [
         "Civil And Construction"
@@ -3603,6 +3603,28 @@
       "postedAt": "2024-01-14T18:30:00.000Z",
       "sectorNames": [],
       "detailUrl": "https://bidassist.com/global-tenders/hampshire-county-council/detail-1e8aeb5a-2e2f-48ba-bd7b-1eb1314d7ccf",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "81e0facf-4eb6-499f-b93a-ba14da17118b",
+      "refNo": "EPC-08-CAO-C-ER-2026",
+      "title": "Engineering, Procurement And Construction (epc) For \"execution Of Doubling Of Bg Railway Track Between Rampurhat Jn. (excl.) And Dumka Jn. (excl.), From Approximately Chainage 100.120 To 162.756 (route Length Approximately 62.636 Km), Including Civil, Formation, Bridges, Permanent Way, Road Crossings, Station/yards, Electrical, Traction, Signalling And Telecommunication Works, In Connection With Rampurhat - Bhagalpur Double Line Project Of Eastern Railway.",
+      "buyer": "Eastern Railway",
+      "purchaserGroup": "Railways",
+      "procurementSource": "IREPS",
+      "state": "Bihar",
+      "value": 7226175125.13,
+      "emd": 144523500,
+      "bidDeadline": "2027-04-30T05:30:00.000Z",
+      "postedAt": "2026-12-31T11:01:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Civil Works Others",
+        "Energy, Oil and Gas",
+        "Excavation",
+        "Bridge Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/eastern-railway/detail-81e0facf-4eb6-499f-b93a-ba14da17118b",
       "matchedKeywords": []
     },
     {
@@ -4363,6 +4385,24 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "ce9ffc50-de79-41d4-a267-9eb4302d4164",
+      "refNo": "RWD/RRRMP/HQ/ET/2026-27/01",
+      "title": "The work encompasses the following stretches: PWD Road to Berath, House of Safipur Sajida to Jogia Pakhar Haji Jahir, Arwal Main Road to Makhdumpur, Rajoi via Dosma to Bel Barahi, PWD Road to Aho Bisanpur, IMPT of Belhar Sahebganj RCD Road to Pasia, Arphater Road to Chilkara, T02 Bhag Barsoi to Jahurpur, Ninga Purani Chowk to Maida Pakthaul Chowk, Upendra Yadav ke Ghar To Yadav Tola Kanhali, Amethia to Sangrampur, L021-T01 to Patna Baijnathpur PMGSY Road to Harijan Tola Via Shimla Pokhar, Lalbag Yatri Shed to Papornausa Road to Dumrawon Mahadalit Tola Middle School, Bikramganj Dinara Path Kolha RCC Pul to Milki Tak, Buxar Sasaram Road to Kataria, Bahadurpur Chowk To Kataha, Subhadra to Bangara, Kamta Bazar Rajauli PMGSY to Sihurni Ramji ojha ke Tola Tak, Laga to Musapur Bahadurpur Amroll, Bihta Shiwala Road to Gandhi Halt Via Pandevpur, Aurangabad Patna Road to Amouna, MRL01-Dehri Tilauthu Road To Bigaha Bhaisaha Daliya, Brahmpur Bagen Road to Rahathua, ABC Canal to Refugee Colony, L028- Gaya Fatehpur Road to Ichoi (VR28), Madhopur PMGSY Sukhulal to Devigani Nautan Via Dusadh Toli, Chainpur PMGSY to Raghunathpur Pachim, Hilsa Fatuha Road to Posanda, L045- T02 to Rabdi (VR45), NH30 to Naranpur Sondhi Road, Baluadih to Manjosh Path, NH-104 Path to Chiknautowa, Alua Bigha to Birra, Ram Chowk to Sukhet, L021-T01 Kaber to Balu Ghat (Track21), Kharagpur Tarapur (PWD) Road Khudiya Mor Se Daulatganj Gaon Tak Path, Ganeli Banhara road (Manjura) to Laskara, PWD Road to Lohiya Kendar, Bairagijhar to Darjibhitta, RCD Main Road se Ghana Chhapur, Ayahiyapur RWD Road to Mahadalit Tola, Bhalni Harpur To Bhalni Maltol GTSNY Road.",
+      "buyer": "Rural Works Department",
+      "procurementSource": "NEWSPAPER_AD",
+      "state": "Bihar",
+      "value": 5645000000,
+      "emd": 113000000,
+      "bidDeadline": "2027-01-24T18:30:00.000Z",
+      "postedAt": "2026-12-22T18:30:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Road Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/rural-works-department/detail-ce9ffc50-de79-41d4-a267-9eb4302d4164",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "f555e68b-06fa-4e3d-b3c7-347fe7a78a3d",
       "refNo": "GEM/2026/B/8452101",
       "title": "Category: Handling ,transport And Other Mining Services - Percentage quote Based - Handling Service, Transport Service, transportation Of Dolomite Or Limestone, Excavation Of dolomite Or Limestone, Ash Transportation, Transportation Of iron Ore, Excavation Of ..",
@@ -4683,21 +4723,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "7474b399-b262-4f04-9fcd-c710a89bf645",
-      "refNo": "1beb2673-bf43-3a7f-9c10-7f7bc43cea2d",
-      "title": "Consultancy And Professional Services",
-      "buyer": "Crown Commercial Service",
-      "value": 5000000000,
-      "bidDeadline": "2027-01-04T18:30:00.000Z",
-      "postedAt": "2026-01-04T18:30:00.000Z",
-      "sectorNames": [
-        "Other Consultancy Services",
-        "Consultancy Services"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/crown-commercial-service/detail-7474b399-b262-4f04-9fcd-c710a89bf645",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "6afb0fff-a403-45b8-8acb-36de95d63366",
       "refNo": "2e7bf731-d428-3794-8aa5-9f1209cbaf7d",
       "title": "Vehicle Lease, Fleet Management And Salary Sacrifice Car Schemes",
@@ -4727,8 +4752,8 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "a268aea9-2126-469d-9735-d954968cdbce",
-      "refNo": "4c368931-2fa7-3e7a-a50f-227360b4d8be",
+      "tenderId": "7474b399-b262-4f04-9fcd-c710a89bf645",
+      "refNo": "1beb2673-bf43-3a7f-9c10-7f7bc43cea2d",
       "title": "Consultancy And Professional Services",
       "buyer": "Crown Commercial Service",
       "value": 5000000000,
@@ -4738,7 +4763,7 @@
         "Other Consultancy Services",
         "Consultancy Services"
       ],
-      "detailUrl": "https://bidassist.com/global-tenders/crown-commercial-service/detail-a268aea9-2126-469d-9735-d954968cdbce",
+      "detailUrl": "https://bidassist.com/global-tenders/crown-commercial-service/detail-7474b399-b262-4f04-9fcd-c710a89bf645",
       "matchedKeywords": []
     },
     {
@@ -4754,6 +4779,21 @@
         "Consultancy Services"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/crown-commercial-service/detail-d0556642-6f55-4f79-81b9-6d856856ab97",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "a268aea9-2126-469d-9735-d954968cdbce",
+      "refNo": "4c368931-2fa7-3e7a-a50f-227360b4d8be",
+      "title": "Consultancy And Professional Services",
+      "buyer": "Crown Commercial Service",
+      "value": 5000000000,
+      "bidDeadline": "2027-01-04T18:30:00.000Z",
+      "postedAt": "2026-01-04T18:30:00.000Z",
+      "sectorNames": [
+        "Other Consultancy Services",
+        "Consultancy Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/crown-commercial-service/detail-a268aea9-2126-469d-9735-d954968cdbce",
       "matchedKeywords": []
     },
     {
@@ -5382,6 +5422,23 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "a6aab32f-811c-4692-945d-75ee6021c943",
+      "refNo": "GTE/39",
+      "title": "Sms Grade Low Silica Limestone Ldcp",
+      "buyer": "NMDC Limited",
+      "procurementSource": "EPROCURE",
+      "state": "Chhattisgarh",
+      "value": 4281984000,
+      "emd": 5000000,
+      "bidDeadline": "2027-01-27T09:30:00.000Z",
+      "postedAt": "2026-12-31T03:30:00.000Z",
+      "sectorNames": [
+        "Minerals and Mining"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/nmdc-limited/detail-a6aab32f-811c-4692-945d-75ee6021c943",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "24641c1c-e985-4660-8f5e-429d2cf10418",
       "refNo": "02 SBD 2026-27",
       "title": "Construction of reservoir and other necessary works for water availability for IMC, Gaya in Dobhi block under Irrigation Division, Gaya.",
@@ -5796,23 +5853,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "c1214efd-56e7-449f-a46e-9a07df491b23",
-      "refNo": "Engg/NZ/Chd/E-Tender/2026-27/42",
-      "title": "E-tender For Design Engineering Procurement And Construction-epc-basis For Proposed Construction Of Investment Building At Sector-49 S.a.s Nagar Mohalipunjab.",
-      "buyer": "Life Insurance Corporation Of India",
-      "state": "Punjab",
-      "value": 3789513474,
-      "emd": 75791000,
-      "bidDeadline": "2027-01-18T18:29:00.000Z",
-      "postedAt": "2026-12-28T11:15:00.000Z",
-      "sectorNames": [
-        "Civil And Construction",
-        "Building Construction"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/life-insurance-corporation-of-india/detail-c1214efd-56e7-449f-a46e-9a07df491b23",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "d1b811a6-a461-484a-8d52-36cdb8f4082d",
       "refNo": "LIC/NZ/ENGG/CHD/42",
       "title": "E-tender For Design, Engineering, Procurement And Construction (epc) Basis For Proposed Construction Of Investment Building At Sector-49, S.a.s Nagar, Mohali (punjab)",
@@ -5828,6 +5868,23 @@
         "Building Construction"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/life-insurance-corporation-of-india/detail-d1b811a6-a461-484a-8d52-36cdb8f4082d",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "c1214efd-56e7-449f-a46e-9a07df491b23",
+      "refNo": "Engg/NZ/Chd/E-Tender/2026-27/42",
+      "title": "E-tender For Design Engineering Procurement And Construction-epc-basis For Proposed Construction Of Investment Building At Sector-49 S.a.s Nagar Mohalipunjab.",
+      "buyer": "Life Insurance Corporation Of India",
+      "state": "Punjab",
+      "value": 3789513474,
+      "emd": 75791000,
+      "bidDeadline": "2027-01-18T18:29:00.000Z",
+      "postedAt": "2026-12-28T11:15:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Building Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/life-insurance-corporation-of-india/detail-c1214efd-56e7-449f-a46e-9a07df491b23",
       "matchedKeywords": []
     },
     {
@@ -5950,8 +6007,8 @@
       "procurementSource": "EPROCURE",
       "state": "Gujarat",
       "value": 3692400000,
-      "emd": 73800000,
-      "bidDeadline": "2027-01-02T09:30:00.000Z",
+      "emd": 39000000,
+      "bidDeadline": "2027-01-16T09:30:00.000Z",
       "postedAt": "2026-10-17T12:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -6307,7 +6364,7 @@
       "procurementSource": "NPROCURE",
       "state": "Gujarat",
       "value": 3348936874,
-      "bidDeadline": "2026-12-31T12:30:00.000Z",
+      "bidDeadline": "2027-01-12T12:30:00.000Z",
       "postedAt": "2026-12-10T12:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -6347,7 +6404,7 @@
       "state": "Kerala",
       "value": 3320668269,
       "emd": 3320682,
-      "bidDeadline": "2027-01-02T05:30:00.000Z",
+      "bidDeadline": "2027-01-08T05:30:00.000Z",
       "postedAt": "2026-12-18T11:00:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -7442,7 +7499,7 @@
       "state": "Tamil Nadu",
       "value": 2700000000,
       "emd": 27000000,
-      "bidDeadline": "2026-12-31T09:30:00.000Z",
+      "bidDeadline": "2027-01-18T09:30:00.000Z",
       "postedAt": "2026-10-29T13:25:00.000Z",
       "sectorNames": [
         "Solid Waste Management"
@@ -7622,13 +7679,31 @@
       "procurementSource": "NPROCURE",
       "state": "Gujarat",
       "value": 2644779970,
-      "bidDeadline": "2027-01-02T12:30:00.000Z",
+      "bidDeadline": "2027-01-06T12:30:00.000Z",
       "postedAt": "2026-12-03T13:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
         "Building Construction"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/gujarat-housing-board/detail-508103ba-49ea-4fcb-9eb1-23d6a601fe9e",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "b78f74a9-bd1c-4744-a3f0-5aac0df59b5e",
+      "refNo": "53 For FY 2026-2027",
+      "title": "Improvement Of Urban Roads Infrastructure And Last Mile Connectivity To Metro Station No. 1, 2, 3 And 4, Along With Main Trunk Road In Hinjewadi, Tal. Mulshi Dist. Pune.",
+      "buyer": "Pune Metropolitan Region Development Authority",
+      "procurementSource": "EPROCURE",
+      "state": "Maharashtra",
+      "value": 2644479849,
+      "emd": 13200000,
+      "bidDeadline": "2027-01-21T12:00:00.000Z",
+      "postedAt": "2026-12-31T12:00:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Road Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/pune-metropolitan-region-development-authority/detail-b78f74a9-bd1c-4744-a3f0-5aac0df59b5e",
       "matchedKeywords": []
     },
     {
@@ -7800,6 +7875,28 @@
       ],
       "detailUrl": "https://bidassist.com/global-tenders/building-construction-department/detail-0778f99f-73f4-492f-9476-b24d20afc20a",
       "matchedKeywords": []
+    },
+    {
+      "tenderId": "f495448b-bef1-4604-bb9a-27b646c94512",
+      "refNo": "RVNL-BBB-STATION-PK-2",
+      "title": "Construction Of Station Buildings, Platforms, Fob, Administrative Buildings, Stores, Control Room On Tunnel Portals, Staff Quarters And Allied Structures Including Earthwork In Cutting And Filling, Development Of Station And Allied Works For Paharpur, Jagatkhana And Bilaspur Stations In Connection With Bhanupali-bilaspur-beri New Railway Line In District Rupnagar Of Punjab & District Bilaspur Of Himachal Pradesh State, India",
+      "buyer": "Rail Vikas Nigam Limited",
+      "purchaserGroup": "Railways",
+      "procurementSource": "IREPS",
+      "state": "Himachal Pradesh",
+      "value": 2546285851.06,
+      "emd": 50900000,
+      "bidDeadline": "2027-02-01T05:30:00.000Z",
+      "postedAt": "2026-12-31T11:28:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Civil Works Others",
+        "Building Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/rail-vikas-nigam-limited/detail-f495448b-bef1-4604-bb9a-27b646c94512",
+      "matchedKeywords": [
+        "new railway line"
+      ]
     },
     {
       "tenderId": "d07a6b1e-ac6b-4002-a634-50ef5b92016d",
@@ -8333,26 +8430,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "a3e83c89-6ee8-45be-a632-43a7e1d1e68b",
-      "refNo": "PM-SETU/AIP/2026-27/299",
-      "title": "Request For Proposal (rfp) For Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster Under Pm-setu In The State Of West Bengal",
-      "buyer": "Technical Education And Training Department",
-      "purchaserGroup": "Education",
-      "procurementSource": "EPROCURE",
-      "state": "West Bengal",
-      "value": 2410000000,
-      "emd": 8194000,
-      "bidDeadline": "2027-01-15T10:30:00.000Z",
-      "postedAt": "2026-12-16T13:25:00.000Z",
-      "sectorNames": [
-        "Other Consultancy Services",
-        "Consultancy Services",
-        "Education And Training Services"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/technical-education-and-training-department/detail-a3e83c89-6ee8-45be-a632-43a7e1d1e68b",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "cf3bc1ae-7b4f-4f03-8727-daf23bb70728",
       "refNo": "PM-SETU/AIP/2026-27/300",
       "title": "Request For Proposal (rfp) For Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster Under Pm-setu In The State Of West Bengal",
@@ -8393,23 +8470,42 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "dc564a9a-92a8-457b-b73d-e00f5fbfdc5c",
-      "refNo": "W-Planning cell/38/MC Beltola/2026-PMD",
-      "title": "Construction Of Esic Medical College Of 50 Ug Seats At Beltola, Assam On Deposit Mode",
+      "tenderId": "a3e83c89-6ee8-45be-a632-43a7e1d1e68b",
+      "refNo": "PM-SETU/AIP/2026-27/299",
+      "title": "Request For Proposal (rfp) For Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster Under Pm-setu In The State Of West Bengal",
+      "buyer": "Technical Education And Training Department",
+      "purchaserGroup": "Education",
+      "procurementSource": "EPROCURE",
+      "state": "West Bengal",
+      "value": 2410000000,
+      "emd": 8194000,
+      "bidDeadline": "2027-01-15T10:30:00.000Z",
+      "postedAt": "2026-12-16T13:25:00.000Z",
+      "sectorNames": [
+        "Other Consultancy Services",
+        "Consultancy Services",
+        "Education And Training Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/technical-education-and-training-department/detail-a3e83c89-6ee8-45be-a632-43a7e1d1e68b",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "76b22f94-4898-45e8-96fa-f4623459a02a",
+      "refNo": "W-Planning cell/39/MC Asansol/2026-PMD",
+      "title": "Construction Of Esic Medical College Of 50 Ug Seats At Asansol, West Bengal On Deposit Mode",
       "buyer": "Employees State Insurance Corporation",
       "purchaserGroup": "Health",
       "procurementSource": "EPROCURE",
-      "state": "Assam",
+      "state": "West Bengal",
       "value": 2410000000,
       "bidDeadline": "2027-01-19T06:30:00.000Z",
       "postedAt": "2026-12-11T12:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
-        "Building Construction",
         "Consultancy Services",
         "Civil And Architectural Services"
       ],
-      "detailUrl": "https://bidassist.com/global-tenders/employees-state-insurance-corporation/detail-dc564a9a-92a8-457b-b73d-e00f5fbfdc5c",
+      "detailUrl": "https://bidassist.com/global-tenders/employees-state-insurance-corporation/detail-76b22f94-4898-45e8-96fa-f4623459a02a",
       "matchedKeywords": []
     },
     {
@@ -8433,55 +8529,23 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "76b22f94-4898-45e8-96fa-f4623459a02a",
-      "refNo": "W-Planning cell/39/MC Asansol/2026-PMD",
-      "title": "Construction Of Esic Medical College Of 50 Ug Seats At Asansol, West Bengal On Deposit Mode",
+      "tenderId": "dc564a9a-92a8-457b-b73d-e00f5fbfdc5c",
+      "refNo": "W-Planning cell/38/MC Beltola/2026-PMD",
+      "title": "Construction Of Esic Medical College Of 50 Ug Seats At Beltola, Assam On Deposit Mode",
       "buyer": "Employees State Insurance Corporation",
       "purchaserGroup": "Health",
       "procurementSource": "EPROCURE",
-      "state": "West Bengal",
+      "state": "Assam",
       "value": 2410000000,
       "bidDeadline": "2027-01-19T06:30:00.000Z",
       "postedAt": "2026-12-11T12:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
+        "Building Construction",
         "Consultancy Services",
         "Civil And Architectural Services"
       ],
-      "detailUrl": "https://bidassist.com/global-tenders/employees-state-insurance-corporation/detail-76b22f94-4898-45e8-96fa-f4623459a02a",
-      "matchedKeywords": []
-    },
-    {
-      "tenderId": "287bdeb3-d0b9-45cd-bae2-1def71a15d8a",
-      "refNo": "PM-SETU/RFP-CR.PATTANA/CR-25",
-      "title": "Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster-12 Channarayapattana",
-      "buyer": "Department Of Industrial Training And Employment",
-      "procurementSource": "EPROCURE",
-      "state": "Karnataka",
-      "value": 2410000000,
-      "emd": 4000000,
-      "bidDeadline": "2027-02-01T11:30:00.000Z",
-      "postedAt": "2026-10-28T07:30:00.000Z",
-      "sectorNames": [],
-      "detailUrl": "https://bidassist.com/global-tenders/department-of-industrial-training-and-employment/detail-287bdeb3-d0b9-45cd-bae2-1def71a15d8a",
-      "matchedKeywords": []
-    },
-    {
-      "tenderId": "1b210cae-9743-40f4-b0b1-77256b73cc48",
-      "refNo": "PM-SETU/RFP-D.Samudra/CR-24",
-      "title": "Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster-11 Devaraya Samudra",
-      "buyer": "Department Of Industrial Training And Employment",
-      "procurementSource": "EPROCURE",
-      "state": "Karnataka",
-      "value": 2410000000,
-      "emd": 4000000,
-      "bidDeadline": "2026-12-31T11:30:00.000Z",
-      "postedAt": "2026-10-28T07:30:00.000Z",
-      "sectorNames": [
-        "Other Consultancy Services",
-        "Consultancy Services"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/department-of-industrial-training-and-employment/detail-1b210cae-9743-40f4-b0b1-77256b73cc48",
+      "detailUrl": "https://bidassist.com/global-tenders/employees-state-insurance-corporation/detail-dc564a9a-92a8-457b-b73d-e00f5fbfdc5c",
       "matchedKeywords": []
     },
     {
@@ -8503,21 +8567,36 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "ebc638ba-404c-4557-b2b0-9cd82f58be26",
-      "refNo": "PM-SETU/RFP-HUBLI/CR-17",
-      "title": "Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster-4 Hubli",
+      "tenderId": "1b210cae-9743-40f4-b0b1-77256b73cc48",
+      "refNo": "PM-SETU/RFP-D.Samudra/CR-24",
+      "title": "Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster-11 Devaraya Samudra",
       "buyer": "Department Of Industrial Training And Employment",
       "procurementSource": "EPROCURE",
       "state": "Karnataka",
       "value": 2410000000,
       "emd": 4000000,
-      "bidDeadline": "2027-01-30T11:30:00.000Z",
-      "postedAt": "2026-10-27T12:00:00.000Z",
+      "bidDeadline": "2026-12-31T11:30:00.000Z",
+      "postedAt": "2026-10-28T07:30:00.000Z",
       "sectorNames": [
         "Other Consultancy Services",
         "Consultancy Services"
       ],
-      "detailUrl": "https://bidassist.com/global-tenders/department-of-industrial-training-and-employment/detail-ebc638ba-404c-4557-b2b0-9cd82f58be26",
+      "detailUrl": "https://bidassist.com/global-tenders/department-of-industrial-training-and-employment/detail-1b210cae-9743-40f4-b0b1-77256b73cc48",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "287bdeb3-d0b9-45cd-bae2-1def71a15d8a",
+      "refNo": "PM-SETU/RFP-CR.PATTANA/CR-25",
+      "title": "Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster-12 Channarayapattana",
+      "buyer": "Department Of Industrial Training And Employment",
+      "procurementSource": "EPROCURE",
+      "state": "Karnataka",
+      "value": 2410000000,
+      "emd": 4000000,
+      "bidDeadline": "2027-02-01T11:30:00.000Z",
+      "postedAt": "2026-10-28T07:30:00.000Z",
+      "sectorNames": [],
+      "detailUrl": "https://bidassist.com/global-tenders/department-of-industrial-training-and-employment/detail-287bdeb3-d0b9-45cd-bae2-1def71a15d8a",
       "matchedKeywords": []
     },
     {
@@ -8533,6 +8612,24 @@
       "postedAt": "2026-10-27T12:15:00.000Z",
       "sectorNames": [],
       "detailUrl": "https://bidassist.com/global-tenders/department-of-industrial-training-and-employment/detail-c775ada9-33de-4001-80fe-24ec3567dee0",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "ebc638ba-404c-4557-b2b0-9cd82f58be26",
+      "refNo": "PM-SETU/RFP-HUBLI/CR-17",
+      "title": "Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster-4 Hubli",
+      "buyer": "Department Of Industrial Training And Employment",
+      "procurementSource": "EPROCURE",
+      "state": "Karnataka",
+      "value": 2410000000,
+      "emd": 4000000,
+      "bidDeadline": "2027-01-30T11:30:00.000Z",
+      "postedAt": "2026-10-27T12:00:00.000Z",
+      "sectorNames": [
+        "Other Consultancy Services",
+        "Consultancy Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/department-of-industrial-training-and-employment/detail-ebc638ba-404c-4557-b2b0-9cd82f58be26",
       "matchedKeywords": []
     },
     {
@@ -8635,6 +8732,60 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "f16569b9-460c-47b7-9d21-a192940c5ae0",
+      "refNo": "309921",
+      "title": "Request For Proposal (rfp) For Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Clusters Morbi-surendranagar Under Pm-setu In The State Of Gujarat",
+      "buyer": "Directorate Of Employment And Training",
+      "purchaserGroup": "Education",
+      "procurementSource": "NPROCURE",
+      "state": "Gujarat",
+      "value": 2410000000,
+      "emd": 72300000,
+      "bidDeadline": "2027-01-08T12:30:00.000Z",
+      "postedAt": "2026-06-01T05:00:00.000Z",
+      "sectorNames": [
+        "Consultancy Services",
+        "Civil And Architectural Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/directorate-of-employment-and-training/detail-f16569b9-460c-47b7-9d21-a192940c5ae0",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "ab58d326-aa7d-4257-911e-8a4c082e16a9",
+      "refNo": "309930",
+      "title": "Request For Proposal (rfp) For Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Clusters Godhara- Halol Under Pm-setu In The State Of Gujarat",
+      "buyer": "Directorate Of Employment And Training",
+      "purchaserGroup": "Education",
+      "procurementSource": "NPROCURE",
+      "state": "Gujarat",
+      "value": 2410000000,
+      "emd": 72300000,
+      "bidDeadline": "2027-01-08T12:30:00.000Z",
+      "postedAt": "2026-06-01T05:00:00.000Z",
+      "sectorNames": [
+        "Other Consultancy Services",
+        "Consultancy Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/directorate-of-employment-and-training/detail-ab58d326-aa7d-4257-911e-8a4c082e16a9",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "479c1232-0fa5-4132-947b-c5147b09a6c0",
+      "refNo": "250052",
+      "title": "Upsidc Leasehold Land Alongwith Building Premise Constructed Thereon Detailed As Under Is Situated At Kosi-iii, Kosikalan-281403 In Mathura District, Uttar Pradesh",
+      "buyer": "Asset Reconstruction Company India Limited",
+      "state": "Uttar Pradesh",
+      "value": 2400000000,
+      "emd": 240000000,
+      "bidDeadline": "2027-01-17T18:30:00.000Z",
+      "postedAt": "2026-12-29T18:30:00.000Z",
+      "sectorNames": [
+        "Real Estate Service"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/asset-reconstruction-company-india-limited/detail-479c1232-0fa5-4132-947b-c5147b09a6c0",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "c33be4da-4a93-4d1c-ad4c-27e1e4312920",
       "refNo": "TGDETPMSETU/AIP/CLUSTER-9/2026",
       "title": "Selection Of Anchor Industry Partner For Upgradation Of Industrial training Institutes (itis) For Cluster – Ix (iti Karimnagar), telangana Under Component – I Of pm-setu",
@@ -8709,6 +8860,25 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "f39b435f-06e6-4232-9a9e-0da657160b74",
+      "refNo": "GEM/2026/B/7480781",
+      "title": "CATEGORY: Hiring of Consultants - Milestone/Deliverable Based - PM- SETU - Selection of Anchor Industry Partner (Non-Hiring Service) for Cluster-10 (Hub ITI, (B) Ongole and 4 Spoke ITIs) - Andhra Pradesh State; PPP and Financial Modelling, PPP Expert, Organiza..",
+      "buyer": "Labour Employment Training And Factories Department",
+      "purchaserGroup": "Education",
+      "procurementSource": "GEM",
+      "state": "Andhra Pradesh",
+      "value": 2400000000,
+      "emd": 8200000,
+      "bidDeadline": "2027-01-08T11:30:00.000Z",
+      "postedAt": "2026-04-27T10:44:02.000Z",
+      "sectorNames": [
+        "Other Consultancy Services",
+        "Consultancy Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/labour-employment-training-and-factories-department/detail-f39b435f-06e6-4232-9a9e-0da657160b74",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "6ccc216b-1a80-4856-9dc2-c25d3418a1d8",
       "refNo": "GEM/2026/B/7481098",
       "title": "CATEGORY: Hiring of Consultants - Milestone/Deliverable Based - PM- SETU - Selection of Anchor Industry Partner (Non-Hiring Service) for Cluster-14 (Hub ITI, Jammalamadugu and 4 Spoke ITIs) - Andhra Pradesh State; PPP and Financial Modelling, PPP Expert, Organ..",
@@ -8747,25 +8917,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "f39b435f-06e6-4232-9a9e-0da657160b74",
-      "refNo": "GEM/2026/B/7480781",
-      "title": "CATEGORY: Hiring of Consultants - Milestone/Deliverable Based - PM- SETU - Selection of Anchor Industry Partner (Non-Hiring Service) for Cluster-10 (Hub ITI, (B) Ongole and 4 Spoke ITIs) - Andhra Pradesh State; PPP and Financial Modelling, PPP Expert, Organiza..",
-      "buyer": "Labour Employment Training And Factories Department",
-      "purchaserGroup": "Education",
-      "procurementSource": "GEM",
-      "state": "Andhra Pradesh",
-      "value": 2400000000,
-      "emd": 8200000,
-      "bidDeadline": "2027-01-08T11:30:00.000Z",
-      "postedAt": "2026-04-27T10:44:02.000Z",
-      "sectorNames": [
-        "Other Consultancy Services",
-        "Consultancy Services"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/labour-employment-training-and-factories-department/detail-f39b435f-06e6-4232-9a9e-0da657160b74",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "20878b81-dd0d-4401-83bd-1953da42b089",
       "refNo": "GEM/2026/B/7480603",
       "title": "CATEGORY: Hiring of Consultants - Milestone/Deliverable Based - PM- SETU - Selection of Anchor Industry Partner (Non-Hiring Service) for Cluster-8 (Hub ITI, Tenali and 4 Spoke ITIs) - Andhra Pradesh State; PPP and Financial Modelling, PPP Expert, Organization ..",
@@ -8794,7 +8945,7 @@
       "state": "Punjab",
       "value": 2394375675.4,
       "emd": 47887600,
-      "bidDeadline": "2027-01-19T05:30:00.000Z",
+      "bidDeadline": "2027-02-10T05:30:00.000Z",
       "postedAt": "2026-09-18T15:37:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -8994,7 +9145,7 @@
       "state": "Tamil Nadu",
       "value": 2306250000,
       "emd": 22500000,
-      "bidDeadline": "2027-01-05T11:30:00.000Z",
+      "bidDeadline": "2027-01-18T11:30:00.000Z",
       "postedAt": "2026-11-27T09:00:00.000Z",
       "sectorNames": [],
       "detailUrl": "https://bidassist.com/global-tenders/registration-department/detail-c9ae0229-f0d3-4e83-9af9-4162ed66ba60",
@@ -9128,6 +9279,25 @@
       "postedAt": "2026-12-26T12:30:00.000Z",
       "sectorNames": [],
       "detailUrl": "https://bidassist.com/global-tenders/nmdc-limited/detail-30263058-ea56-496b-b01b-001035750096",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "40a0226f-a9c6-4fe7-ad1a-d88ad91f1a44",
+      "refNo": "RW/HYD/Misc-28/NIT/2026-27/02 Dt 31.12.2026",
+      "title": "Widening And Strengthening To 4-lane With Paved Shoulders From Km 159/000 To 165/400, Km 186/000 To 214/287 Of Hyderabad-bhupalapatnam Section Of Nh-163 In The State Of Telangana On Epc Mode",
+      "buyer": "Ministry Of Road Transport And Highways",
+      "purchaserGroup": "Road Transportation",
+      "procurementSource": "EPROCURE",
+      "state": "Telangana",
+      "value": 2255820014,
+      "emd": 22600000,
+      "bidDeadline": "2027-02-13T09:30:00.000Z",
+      "postedAt": "2026-12-31T09:30:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Road Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/ministry-of-road-transport-and-highways/detail-40a0226f-a9c6-4fe7-ad1a-d88ad91f1a44",
       "matchedKeywords": []
     },
     {
@@ -9361,7 +9531,7 @@
       "state": "Gujarat",
       "value": 2203687563.54,
       "emd": 44100000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T16:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -9370,25 +9540,6 @@
         "Electrical and Electronics"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/madhya-gujarat-vij-company-limited/detail-7d398976-b3c2-4144-bbf4-e7bff23b56d6",
-      "matchedKeywords": []
-    },
-    {
-      "tenderId": "aaf17e83-b1a4-41df-adf7-b1099961019b",
-      "refNo": "CE-C-RSP-MLG-ROB-2026-04",
-      "title": "1). Construction Of 2 Lane Rob In Lieu Of Lc No. - Kj-56, At Km 85/8-9, Between Station Simraha (smh) To Forbase (fbg), Connecting Road Dholbaza To Nh-27, Araria, Bihar. Between Station Kusiargaon (ksy) To Arariya (arr), Connecting Road Bochi To Arariya, Arariya, Bihar.2). Construction Of 2 Lane Rob & Lhs In Lieu Of Lc No. - Kj-33, At Km 51/4-5, Between Station Jalalgarh (jag) To Kusiargaon (ksy), Connecting Road Chatar To Matiari, Arariya, Bihar.3). Construction Of 2 Lane Rob In Lieu Of Lc No. - Kj-72, At Km 104/4-5, Between Station Bathnaha (btf) To Jogbani (jbn), Connecting Road Bathnaha To Jogbani, Araria, Bihar.4)construction Of Rob In Lieu Of Lc No. - Sk-318 ,at Km 89/2-3, Between Station Hatwar (hwr) To Kishanganj (kne), Connecting Road Nh-27 To Kishanganj, Kishanganj, Bihar To Aluabari (aub), Connecting Road Barapokhar To Udragori, Kishanganj, Bihar.",
-      "buyer": "Northeast Frontier Railway",
-      "purchaserGroup": "Railways",
-      "procurementSource": "IREPS",
-      "state": "West Bengal",
-      "value": 2201266606.14,
-      "emd": 44025300,
-      "bidDeadline": "2027-01-21T06:30:00.000Z",
-      "postedAt": "2026-12-30T11:55:00.000Z",
-      "sectorNames": [
-        "Civil And Construction",
-        "Bridge Construction"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/northeast-frontier-railway/detail-aaf17e83-b1a4-41df-adf7-b1099961019b",
       "matchedKeywords": []
     },
     {
@@ -9408,6 +9559,25 @@
         "Bridge Construction"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/northeast-frontier-railway/detail-9893af44-1dac-483e-9df9-7bf17faff9bb",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "aaf17e83-b1a4-41df-adf7-b1099961019b",
+      "refNo": "CE-C-RSP-MLG-ROB-2026-04",
+      "title": "1). Construction Of 2 Lane Rob In Lieu Of Lc No. - Kj-56, At Km 85/8-9, Between Station Simraha (smh) To Forbase (fbg), Connecting Road Dholbaza To Nh-27, Araria, Bihar. Between Station Kusiargaon (ksy) To Arariya (arr), Connecting Road Bochi To Arariya, Arariya, Bihar.2). Construction Of 2 Lane Rob & Lhs In Lieu Of Lc No. - Kj-33, At Km 51/4-5, Between Station Jalalgarh (jag) To Kusiargaon (ksy), Connecting Road Chatar To Matiari, Arariya, Bihar.3). Construction Of 2 Lane Rob In Lieu Of Lc No. - Kj-72, At Km 104/4-5, Between Station Bathnaha (btf) To Jogbani (jbn), Connecting Road Bathnaha To Jogbani, Araria, Bihar.4)construction Of Rob In Lieu Of Lc No. - Sk-318 ,at Km 89/2-3, Between Station Hatwar (hwr) To Kishanganj (kne), Connecting Road Nh-27 To Kishanganj, Kishanganj, Bihar To Aluabari (aub), Connecting Road Barapokhar To Udragori, Kishanganj, Bihar.",
+      "buyer": "Northeast Frontier Railway",
+      "purchaserGroup": "Railways",
+      "procurementSource": "IREPS",
+      "state": "West Bengal",
+      "value": 2201266606.14,
+      "emd": 44025300,
+      "bidDeadline": "2027-01-21T06:30:00.000Z",
+      "postedAt": "2026-12-30T11:55:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Bridge Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/northeast-frontier-railway/detail-aaf17e83-b1a4-41df-adf7-b1099961019b",
       "matchedKeywords": []
     },
     {
@@ -9522,7 +9692,7 @@
       "state": "Gujarat",
       "value": 2151990072.95,
       "emd": 0,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T14:30:00.000Z",
       "sectorNames": [
         "Transportation and Logistics",
@@ -9605,7 +9775,7 @@
       "state": "Telangana",
       "value": 2135900000,
       "emd": 64100000,
-      "bidDeadline": "2027-01-04T09:30:00.000Z",
+      "bidDeadline": "2027-01-14T09:30:00.000Z",
       "postedAt": "2026-09-14T13:25:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -9883,7 +10053,7 @@
       "state": "Karnataka",
       "value": 2041592755.77,
       "emd": 20416000,
-      "bidDeadline": "2027-01-01T09:30:00.000Z",
+      "bidDeadline": "2027-01-08T09:30:00.000Z",
       "postedAt": "2026-11-25T10:55:40.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -9955,6 +10125,23 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "449d9edc-c18e-4f84-b0cd-269870205fab",
+      "refNo": "LIC/NZ/ENGG/CHD/43",
+      "title": "E-tender For Designengineering Procurement And Construction-epc- Basis For Proposed Construction Of Investment Building At Shopping Plaza Site Ranjit Avenue D-block Amritsar Punjab.",
+      "buyer": "Life Insurance Corporation Of India",
+      "state": "Punjab",
+      "value": 2019001413.69,
+      "emd": 40380000,
+      "bidDeadline": "2027-01-20T18:29:00.000Z",
+      "postedAt": "2026-12-30T04:55:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Building Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/life-insurance-corporation-of-india/detail-449d9edc-c18e-4f84-b0cd-269870205fab",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "38e1d909-dea8-40a5-b00a-a655f75eb76d",
       "refNo": "LIC/NZ/ENGG/CHD/43",
       "title": "E-tender For Design, Engineering, Procurement And Construction (epc) Basis For Proposed Construction Of Investment Building At Shopping Plaza Site, Ranjit Avenue, D-block, Amritsar (punjab).",
@@ -10008,26 +10195,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "49ed8831-b011-431c-b759-9a9bde5939fd",
-      "refNo": "PMSETU/AIP/26-27/296",
-      "title": "Request For Proposal (rfp) For Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster Under Pm-setu In The State Of West Bengal",
-      "buyer": "Technical Education And Training Department",
-      "purchaserGroup": "Education",
-      "procurementSource": "EPROCURE",
-      "state": "West Bengal",
-      "value": 2010000000,
-      "emd": 6834000,
-      "bidDeadline": "2027-01-15T10:30:00.000Z",
-      "postedAt": "2026-12-16T13:25:00.000Z",
-      "sectorNames": [
-        "Other Consultancy Services",
-        "Consultancy Services",
-        "Education And Training Services"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/technical-education-and-training-department/detail-49ed8831-b011-431c-b759-9a9bde5939fd",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "06653cda-41cc-4467-8af7-e70b147dfb2e",
       "refNo": "PM-SETU/AIP/2026-27/298",
       "title": "Request For Proposal (rfp) For Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster Under Pm-setu In The State Of West Bengal",
@@ -10045,6 +10212,26 @@
         "Education And Training Services"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/technical-education-and-training-department/detail-06653cda-41cc-4467-8af7-e70b147dfb2e",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "49ed8831-b011-431c-b759-9a9bde5939fd",
+      "refNo": "PMSETU/AIP/26-27/296",
+      "title": "Request For Proposal (rfp) For Selection Of An Anchor Industry Partner (aip) For Upgradation Of Iti Cluster Under Pm-setu In The State Of West Bengal",
+      "buyer": "Technical Education And Training Department",
+      "purchaserGroup": "Education",
+      "procurementSource": "EPROCURE",
+      "state": "West Bengal",
+      "value": 2010000000,
+      "emd": 6834000,
+      "bidDeadline": "2027-01-15T10:30:00.000Z",
+      "postedAt": "2026-12-16T13:25:00.000Z",
+      "sectorNames": [
+        "Other Consultancy Services",
+        "Consultancy Services",
+        "Education And Training Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/technical-education-and-training-department/detail-49ed8831-b011-431c-b759-9a9bde5939fd",
       "matchedKeywords": []
     },
     {
@@ -10176,6 +10363,25 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "d90435fa-464e-44f7-9137-5fd5cdc92134",
+      "refNo": "GEM/2026/B/7480936",
+      "title": "CATEGORY: Hiring of Consultants - Milestone/Deliverable Based - PM- SETU - Selection of Anchor Industry Partner (Non-Hiring Service) for Cluster-12 (Hub ITI, Santhipuram and 3 Spoke ITIs) - Andhra Pradesh State; PPP and Financial Modelling, PPP Expert, Organiz..",
+      "buyer": "Labour Employment Training And Factories Department",
+      "purchaserGroup": "Education",
+      "procurementSource": "GEM",
+      "state": "Andhra Pradesh",
+      "value": 2000000000,
+      "emd": 6800000,
+      "bidDeadline": "2027-01-08T11:30:00.000Z",
+      "postedAt": "2026-04-27T11:02:10.000Z",
+      "sectorNames": [
+        "Other Consultancy Services",
+        "Consultancy Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/labour-employment-training-and-factories-department/detail-d90435fa-464e-44f7-9137-5fd5cdc92134",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "92490d37-6ef0-4bb5-a28d-12ef9d7d7ff8",
       "refNo": "GEM/2026/B/7481018",
       "title": "CATEGORY: Hiring of Consultants - Milestone/Deliverable Based - PM- SETU - Selection of Anchor Industry Partner (Non-Hiring Service) for Cluster-13 (Hub ITI, Chittoor and 3 Spoke ITIs) - Andhra Pradesh State; PPP and Financial Modelling, PPP Expert, Organizati..",
@@ -10211,25 +10417,6 @@
         "Consultancy Services"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/labour-employment-training-and-factories-department/detail-b15b3bbb-7cc6-470e-83fd-ca7dea9521e7",
-      "matchedKeywords": []
-    },
-    {
-      "tenderId": "d90435fa-464e-44f7-9137-5fd5cdc92134",
-      "refNo": "GEM/2026/B/7480936",
-      "title": "CATEGORY: Hiring of Consultants - Milestone/Deliverable Based - PM- SETU - Selection of Anchor Industry Partner (Non-Hiring Service) for Cluster-12 (Hub ITI, Santhipuram and 3 Spoke ITIs) - Andhra Pradesh State; PPP and Financial Modelling, PPP Expert, Organiz..",
-      "buyer": "Labour Employment Training And Factories Department",
-      "purchaserGroup": "Education",
-      "procurementSource": "GEM",
-      "state": "Andhra Pradesh",
-      "value": 2000000000,
-      "emd": 6800000,
-      "bidDeadline": "2027-01-08T11:30:00.000Z",
-      "postedAt": "2026-04-27T11:02:10.000Z",
-      "sectorNames": [
-        "Other Consultancy Services",
-        "Consultancy Services"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/labour-employment-training-and-factories-department/detail-d90435fa-464e-44f7-9137-5fd5cdc92134",
       "matchedKeywords": []
     },
     {
@@ -10617,6 +10804,25 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "9b4c2717-9ca6-4085-8075-58e66fb5d5e2",
+      "refNo": "52/EE/CE/JCD-5/PWD/2026-27",
+      "title": "Construction Of 72 Nos Court Rooms And 198 Nos. Twin Sharing Lawyers Chambers Including Civil And Eandm Services, Adjacent To Existing District Court Under Phase 1 Of Redevelopment Of District Court, Sector 10, Dwarka On Epc (mode-i) Basis.",
+      "buyer": "Public Works Department",
+      "purchaserGroup": "Road Transportation",
+      "procurementSource": "EPROCURE",
+      "state": "Delhi",
+      "value": 1884060107,
+      "emd": 19840601,
+      "bidDeadline": "2027-01-21T09:30:00.000Z",
+      "postedAt": "2026-12-31T12:30:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Building Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/public-works-department/detail-9b4c2717-9ca6-4085-8075-58e66fb5d5e2",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "c5769471-901e-4002-a912-91231e7cbc87",
       "refNo": "EL-TRD-W-2x25-EPC-PSI-R-1",
       "title": "Design, Supply, Erection, Testing And Commissioning Of 220/132/55kv Scott Connected Traction Substation And Switching Posts For 2x25kv At Feeding System Between Udhana- Jalgaon Section Of Mumbai Division Of Western Railway In Connection To Work Of \"increasing Load To 3000mt",
@@ -10745,6 +10951,25 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "67aced90-b77c-43f2-bd84-f5ab98142950",
+      "refNo": "NHAI/11011/2/Tenders- ROJ/EPC-JB/40",
+      "title": "Rfp For Construction Of Long Term Rectification Measures At Following 4 No. Of Morth Identified Blackspot Locations On Jaipur Mahwa Bharatpur Section Of Nh 21 In Dausa And Bharatpur District In The State Of Rajasthan",
+      "buyer": "National Highways Authority Of India",
+      "purchaserGroup": "Road Transportation",
+      "procurementSource": "EPROCURE",
+      "state": "Rajasthan",
+      "value": 1856000000,
+      "emd": 18560000,
+      "bidDeadline": "2027-02-15T05:30:00.000Z",
+      "postedAt": "2026-12-31T07:30:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Bridge Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/national-highways-authority-of-india/detail-67aced90-b77c-43f2-bd84-f5ab98142950",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "c4f20057-62e7-4900-999c-72be57061dc5",
       "refNo": "KPTCL/2026-27/SS/WORK_INDENT4454",
       "title": "Establishing 2x100 Mva, 220/66kv Outdoor Gis Sub-station In The Premises Of Existing 66/11kv Sub-station At Mulbagilu Along With Associated 220kv And 66kv Oh/ug Lines",
@@ -10789,7 +11014,7 @@
       "state": "Gujarat",
       "value": 1838647698.55,
       "emd": 0,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T16:30:00.000Z",
       "sectorNames": [
         "Transportation and Logistics",
@@ -10924,6 +11149,26 @@
         "Electrical and Electronics"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/jharkhand-bijli-vitran-nigam-limited/detail-59e60b95-071e-4295-801b-56f2efd30dc1",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "56b485bf-2919-4673-9db7-5297795f624e",
+      "refNo": "SER-HQ-Engg-KGP-26-03",
+      "title": "Strengthening/rehabilitation/re-construction Of Sub-structure & Super Structure Of Existing Bridges Including Jacketing Of Piers And Development Of Apron/launching Apron, Launching & De-launching Of Slabs/girders, Approach Track Work, Boulder Pitching Etc. In Connection With Running Of 25t Axle Load In Ser To Achieve 3000mt Mission Under The Jurisdiction Of Aden/bls In Kharagpur Division.",
+      "buyer": "South Eastern Railway",
+      "purchaserGroup": "Railways",
+      "procurementSource": "IREPS",
+      "state": "Odisha",
+      "value": 1807744620.9,
+      "emd": 36154900,
+      "bidDeadline": "2027-01-27T10:00:00.000Z",
+      "postedAt": "2026-12-31T07:15:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Civil Works Others",
+        "Bridge Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/south-eastern-railway/detail-56b485bf-2919-4673-9db7-5297795f624e",
       "matchedKeywords": []
     },
     {
@@ -11372,7 +11617,7 @@
       "state": "Gujarat",
       "value": 1764316441.46,
       "emd": 35300000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T14:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -11687,6 +11932,22 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "50f11000-5625-4c0a-9b6e-4a5143a92a31",
+      "refNo": "PGVCL/Tech/UG HT/RCC P21/Vavdi/2026-27/56",
+      "title": "Site Survey, Designing, Engineering, Procurement, Supply, Loading, Transportation, Unloading, Insurance, Delivery At Site, Handling, Storage, Installation, Testing, Commissioning Including Documentation Of All Items/material Required To Complete Works For Turnkey Based Contract For Conversion Of Existing 11 Kv Over Head Ht Line Into Under Ground Cable Network With Scada-compatible Rmus, Scada-compatible Compact Substations (css) At Vavdi Sub Division Of Rajkot City Circle Under Pgvcl With Gis Mapping / Geo Urja Mapping (developed By Guvnl) And Asset Tagging Under Si Scheme (package-21)",
+      "buyer": "Paschim Gujarat Vij Company Limited",
+      "procurementSource": "NPROCURE",
+      "state": "Gujarat",
+      "value": 1711149576.34,
+      "bidDeadline": "2027-01-12T12:30:00.000Z",
+      "postedAt": "2026-12-05T14:33:00.000Z",
+      "sectorNames": [
+        "Energy, Oil and Gas"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/paschim-gujarat-vij-company-limited/detail-50f11000-5625-4c0a-9b6e-4a5143a92a31",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "8992b8f3-9322-46cb-be57-17b57c7a0480",
       "refNo": "CPC-124/2026-27",
       "title": "Engineering Supply Erection Testing And Commissioning Work For Retrofitting And Implementation Of Sas For Remote Control And Monitoring Of Grids Under Stams Phase-2 Scheme On Turnkey Contract Basis.",
@@ -11771,7 +12032,7 @@
       "state": "Maharashtra",
       "value": 1699992092,
       "emd": 8499960,
-      "bidDeadline": "2027-01-04T09:30:00.000Z",
+      "bidDeadline": "2027-01-07T09:30:00.000Z",
       "postedAt": "2026-12-15T08:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -11807,7 +12068,7 @@
       "state": "Haryana",
       "value": 1693085906,
       "emd": 33900000,
-      "bidDeadline": "2027-01-05T11:30:00.000Z",
+      "bidDeadline": "2027-01-12T11:30:00.000Z",
       "postedAt": "2026-11-19T11:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -12035,7 +12296,7 @@
       "state": "Uttarakhand",
       "value": 1648100000,
       "emd": 19000000,
-      "bidDeadline": "2027-01-04T11:30:00.000Z",
+      "bidDeadline": "2027-01-08T11:30:00.000Z",
       "postedAt": "2026-12-15T12:00:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -12202,7 +12463,7 @@
       "state": "Uttarakhand",
       "value": 1629821290,
       "emd": 18798000,
-      "bidDeadline": "2026-12-31T10:30:00.000Z",
+      "bidDeadline": "2027-01-05T10:30:00.000Z",
       "postedAt": "2026-12-17T03:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -12295,7 +12556,7 @@
       "state": "Gujarat",
       "value": 1605952649.77,
       "emd": 32200000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T14:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -12314,7 +12575,7 @@
       "state": "Gujarat",
       "value": 1603218223.54,
       "emd": 32100000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T16:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -12372,7 +12633,7 @@
       "state": "Karnataka",
       "value": 1600000000,
       "emd": 16000000,
-      "bidDeadline": "2027-01-11T09:30:00.000Z",
+      "bidDeadline": "2027-01-25T09:30:00.000Z",
       "postedAt": "2026-08-17T03:30:00.000Z",
       "sectorNames": [
         "Transportation and Logistics"
@@ -12774,7 +13035,7 @@
       "state": "Karnataka",
       "value": 1539783078.98,
       "emd": 15398000,
-      "bidDeadline": "2027-01-18T18:30:00.000Z",
+      "bidDeadline": "2027-01-19T09:30:00.000Z",
       "postedAt": "2026-12-18T11:54:25.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -12969,7 +13230,7 @@
       "state": "Gujarat",
       "value": 1509796804.97,
       "emd": 30200000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T16:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -12989,7 +13250,7 @@
       "value": 1508438000,
       "emd": 30168760,
       "bidDeadline": "2027-01-05T11:35:00.000Z",
-      "postedAt": "2026-12-22T18:30:00.000Z",
+      "postedAt": "2026-12-30T18:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
         "Electrical Works",
@@ -13026,7 +13287,7 @@
       "state": "West Bengal",
       "value": 1507200000,
       "emd": 10000000,
-      "bidDeadline": "2027-01-04T09:30:00.000Z",
+      "bidDeadline": "2027-01-11T09:30:00.000Z",
       "postedAt": "2026-12-14T08:00:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -13089,24 +13350,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "f6cd300b-4f8f-4211-8e18-6ca701d49f05",
-      "refNo": "NBCC/SBG(WB)/CONS/UDMA/ND/416",
-      "title": "Consultancy Services For Development Of River Ghat At Nabadwip Under The Department Of Urban Development And Municipal Affairs (udma), Govt. Of West Bengal And Nbcc (india) Limited.",
-      "buyer": "NBCC India Limited",
-      "state": "West Bengal",
-      "value": 1500000000,
-      "emd": 112500,
-      "bidDeadline": "2027-01-07T05:30:00.000Z",
-      "postedAt": "2026-12-24T06:00:00.000Z",
-      "sectorNames": [
-        "Other Consultancy Services",
-        "Consultancy Services",
-        "Civil And Architectural Services"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/nbcc-india-limited/detail-f6cd300b-4f8f-4211-8e18-6ca701d49f05",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "62688fe1-9e8c-418a-a6a4-cbfacad75e66",
       "refNo": "NBCC/SBGWB/CONS/UDMA/KMDA_Tangra/2026/418",
       "title": "Consultancy Services For Redevelopment Of China Town At Tangra Under The Department Of Urban Development Municipal Affairs (udma), Govt. Of West Bengal And Nbcc (india) Limited",
@@ -13138,6 +13381,24 @@
         "Consultancy Services"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/nbcc-india-limited/detail-cb858b9a-ad89-4c1a-84f9-003767460a54",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "f6cd300b-4f8f-4211-8e18-6ca701d49f05",
+      "refNo": "NBCC/SBG(WB)/CONS/UDMA/ND/416",
+      "title": "Consultancy Services For Development Of River Ghat At Nabadwip Under The Department Of Urban Development And Municipal Affairs (udma), Govt. Of West Bengal And Nbcc (india) Limited.",
+      "buyer": "NBCC India Limited",
+      "state": "West Bengal",
+      "value": 1500000000,
+      "emd": 112500,
+      "bidDeadline": "2027-01-07T05:30:00.000Z",
+      "postedAt": "2026-12-24T06:00:00.000Z",
+      "sectorNames": [
+        "Other Consultancy Services",
+        "Consultancy Services",
+        "Civil And Architectural Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/nbcc-india-limited/detail-f6cd300b-4f8f-4211-8e18-6ca701d49f05",
       "matchedKeywords": []
     },
     {
@@ -13365,24 +13626,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "cf7e1dc3-696e-4dfd-8d0f-2f683d91b3fe",
-      "refNo": "BRPNNLDBGC0091868",
-      "title": "Widening & Strengthening of Madhepur-Tamuria-Andhradhari-Rampur-Bhupati Road from Ch.0+000 to 39+210 (Total Length-39.210 km) in the district of Madhubani for the year 2026-27.",
-      "buyer": "Bihar Rajya Pul Nirman Nigam Limited",
-      "procurementSource": "NEWSPAPER_AD",
-      "state": "Bihar",
-      "value": 1483379000,
-      "emd": 15334000,
-      "bidDeadline": "2027-01-18T18:30:00.000Z",
-      "postedAt": null,
-      "sectorNames": [
-        "Civil And Construction",
-        "Road Construction"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/bihar-rajya-pul-nirman-nigam-limited/detail-cf7e1dc3-696e-4dfd-8d0f-2f683d91b3fe",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "0127aa18-848f-4e42-9fa7-9d5a88bea0b2",
       "refNo": "BRPNNL/DBG/C009/1868",
       "title": "Widening & Strengthening of Madhepur-Tamuria-Andhradhari-Rampur-Bhupatti Road from Ch.0+000 to 39+210 (Total Length - 39.210 km) in the district of Madhubani for the year 2026-27.",
@@ -13398,6 +13641,24 @@
         "Road Construction"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/bihar-rajya-pul-nirman-nigam-limited/detail-0127aa18-848f-4e42-9fa7-9d5a88bea0b2",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "cf7e1dc3-696e-4dfd-8d0f-2f683d91b3fe",
+      "refNo": "BRPNNLDBGC0091868",
+      "title": "Widening & Strengthening of Madhepur-Tamuria-Andhradhari-Rampur-Bhupati Road from Ch.0+000 to 39+210 (Total Length-39.210 km) in the district of Madhubani for the year 2026-27.",
+      "buyer": "Bihar Rajya Pul Nirman Nigam Limited",
+      "procurementSource": "NEWSPAPER_AD",
+      "state": "Bihar",
+      "value": 1483379000,
+      "emd": 15334000,
+      "bidDeadline": "2027-01-18T18:30:00.000Z",
+      "postedAt": null,
+      "sectorNames": [
+        "Civil And Construction",
+        "Road Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/bihar-rajya-pul-nirman-nigam-limited/detail-cf7e1dc3-696e-4dfd-8d0f-2f683d91b3fe",
       "matchedKeywords": []
     },
     {
@@ -13418,6 +13679,20 @@
         "Electrical and Electronics"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/konkan-railway-corporation-limited/detail-448962a3-0b88-457d-961c-d6de2cf0ab76",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "f10394b9-e25e-4222-aeab-e1179144b513",
+      "refNo": "KNNL/2025-26/LI/WORK_INDENT3323/CALL-2",
+      "title": "Survey Investigation Design Supply Installation Testing &commissioning Of Lis (head Works Consisting Of Instltn Of 3 Nos Of Vt Pumps 1 No Of Tc Of 12.5 Mva Cap) & Gravity Pipe Dyst. Network With Ms/hdpe/opvc Pipes Incl Structures Along With The Provision Of Sv, Bv, Av For Providing Irrigation Facility To 5373ha Of Ca In Chikodi Tq Belagavi Dist Incl O & M For A Period Of 5 Years After Successful Completion Of Work For Mahalaxmi Lift Irrigation Scheme Phase Ii On Turnkey Basis",
+      "buyer": "Karnataka Neeravari Nigam Limited",
+      "state": "Karnataka",
+      "value": 1474758051.66,
+      "emd": 14748000,
+      "bidDeadline": "2027-01-18T10:30:00.000Z",
+      "postedAt": "2026-12-30T13:30:50.000Z",
+      "sectorNames": [],
+      "detailUrl": "https://bidassist.com/global-tenders/karnataka-neeravari-nigam-limited/detail-f10394b9-e25e-4222-aeab-e1179144b513",
       "matchedKeywords": []
     },
     {
@@ -13448,7 +13723,7 @@
       "state": "Gujarat",
       "value": 1467978715.71,
       "emd": 29400000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T16:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -13567,6 +13842,21 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "51259331-be4f-4258-b4f2-764d9c0d2cec",
+      "refNo": "GEM/2026/B/8450142",
+      "title": "Category: Hiring Of Agency For It Projects- Milestone Basis",
+      "buyer": "Airports Authority Of India",
+      "procurementSource": "GEM",
+      "state": "Delhi",
+      "value": 1443962169,
+      "emd": 16939622,
+      "bidDeadline": "2027-01-21T05:30:00.000Z",
+      "postedAt": "2026-12-31T05:17:28.000Z",
+      "sectorNames": [],
+      "detailUrl": "https://bidassist.com/global-tenders/airports-authority-of-india/detail-51259331-be4f-4258-b4f2-764d9c0d2cec",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "2f60b94f-9f08-4dd3-bd43-64b3e10f1857",
       "refNo": "3000072579",
       "title": "Work of BG Railway Siding, General Electrification works ,OHE and S&T for proposed 2x660 MW Thermal Power Replacement Project Koradi TPS, Dist. Nagpur",
@@ -13591,7 +13881,7 @@
       "state": "Gujarat",
       "value": 1441362391.57,
       "emd": 28900000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T14:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -14073,7 +14363,7 @@
       "state": "Gujarat",
       "value": 1364724214.12,
       "emd": 27300000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T14:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -14196,7 +14486,7 @@
       "state": "Gujarat",
       "value": 1338856391.66,
       "emd": 0,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T16:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -14592,7 +14882,7 @@
       "state": "Gujarat",
       "value": 1298013658.26,
       "emd": 26000000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T14:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -15101,7 +15391,7 @@
       "state": "Haryana",
       "value": 1227650661,
       "emd": 13276507,
-      "bidDeadline": "2027-01-08T09:30:00.000Z",
+      "bidDeadline": "2027-01-12T09:30:00.000Z",
       "postedAt": "2026-12-11T12:01:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -15806,9 +16096,9 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "00063538-6b95-494e-bb79-90275ba876f2",
-      "refNo": "06 SBD 2026-27",
-      "title": "Work involves removal of shoals at various locations in the Ganga River between the downstream of JP Setu and Mahatma Gandhi Setu (Agenda No. 251/642/2027, 251/647/2027).",
+      "tenderId": "be92d854-98f4-4139-8e78-bf6a3fa95805",
+      "refNo": "06SBD202627",
+      "title": "Work involves removal of shoals from various locations in the Ganga River between the downstream of JP Setu and Mahatma Gandhi Setu (Agenda No. 251/642/2027, 251/647/2027).",
       "buyer": "Water Resources Department",
       "procurementSource": "NEWSPAPER_AD",
       "state": "Bihar",
@@ -15820,7 +16110,7 @@
         "Civil And Construction",
         "Civil Works Others"
       ],
-      "detailUrl": "https://bidassist.com/global-tenders/water-resources-department/detail-00063538-6b95-494e-bb79-90275ba876f2",
+      "detailUrl": "https://bidassist.com/global-tenders/water-resources-department/detail-be92d854-98f4-4139-8e78-bf6a3fa95805",
       "matchedKeywords": []
     },
     {
@@ -15842,9 +16132,9 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "be92d854-98f4-4139-8e78-bf6a3fa95805",
-      "refNo": "06SBD202627",
-      "title": "Work involves removal of shoals from various locations in the Ganga River between the downstream of JP Setu and Mahatma Gandhi Setu (Agenda No. 251/642/2027, 251/647/2027).",
+      "tenderId": "00063538-6b95-494e-bb79-90275ba876f2",
+      "refNo": "06 SBD 2026-27",
+      "title": "Work involves removal of shoals at various locations in the Ganga River between the downstream of JP Setu and Mahatma Gandhi Setu (Agenda No. 251/642/2027, 251/647/2027).",
       "buyer": "Water Resources Department",
       "procurementSource": "NEWSPAPER_AD",
       "state": "Bihar",
@@ -15856,7 +16146,7 @@
         "Civil And Construction",
         "Civil Works Others"
       ],
-      "detailUrl": "https://bidassist.com/global-tenders/water-resources-department/detail-be92d854-98f4-4139-8e78-bf6a3fa95805",
+      "detailUrl": "https://bidassist.com/global-tenders/water-resources-department/detail-00063538-6b95-494e-bb79-90275ba876f2",
       "matchedKeywords": []
     },
     {
@@ -15889,6 +16179,23 @@
       "postedAt": "2026-12-19T03:30:00.000Z",
       "sectorNames": [],
       "detailUrl": "https://bidassist.com/global-tenders/national-highways-authority-of-india/detail-6a023ea7-5bec-496e-8181-f7edef66be43",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "07baebcf-90c3-43dc-bb4a-f4c32fa2b2e8",
+      "refNo": "NIT 06SBD/2026-27, GSFPD, Digha, Patna",
+      "title": "Shoal Removal Between D/s Of J.p. Setu And U/s Of Mahatma Gandhi Setu Of Ganga River (agenda No. 251/642/2027 & 251/647/2027)",
+      "buyer": "Water Resources Department",
+      "state": "Bihar",
+      "value": 1168270200,
+      "emd": 12683000,
+      "bidDeadline": "2027-01-05T09:30:02.000Z",
+      "postedAt": "2026-12-31T04:30:02.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Excavation"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/water-resources-department/detail-07baebcf-90c3-43dc-bb4a-f4c32fa2b2e8",
       "matchedKeywords": []
     },
     {
@@ -15945,6 +16252,24 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "f476d316-2246-4b1b-b9f1-a94eb6624f5a",
+      "refNo": "E-Tender Notice No. 09 of 2026-27 Sr. No. 01",
+      "title": "Engineering, Procurement & Construction (epc), Design, Erection, Testing & Commissioning Of Centre Of Excellence Building At Bulk Drug Park, Gidc, Jambusar, Gujarat",
+      "buyer": "Gujarat Industrial Development Corporation",
+      "procurementSource": "NPROCURE",
+      "state": "Gujarat",
+      "value": 1155586389.37,
+      "emd": 0,
+      "bidDeadline": "2027-01-02T11:30:00.000Z",
+      "postedAt": "2026-10-27T11:00:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Building Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/gujarat-industrial-development-corporation/detail-f476d316-2246-4b1b-b9f1-a94eb6624f5a",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "c17e49b1-f6a2-49ae-aa6b-c00587042071",
       "refNo": "KSP/2026-27/IND0682",
       "title": "Supply, Installation & Maintenance Of Cctv Cameras At Police Stations Across The Karnataka State",
@@ -15960,6 +16285,25 @@
         "Electrical and Electronics"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/police-department/detail-c17e49b1-f6a2-49ae-aa6b-c00587042071",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "563446f6-4951-4070-9f08-5d34bdac5adf",
+      "refNo": "NHAI/11011/2/Tenders- ROJ/EPC-JB/39",
+      "title": "Rfp For Construction Of Grade Separated Structures (lvup Or Vup) Along Service Road On Bhs At Following At Grade Locations On Jaipur Mahwa Bharatpur Section Of Nh 21 In District Dausa In The State Of Rajasthan",
+      "buyer": "National Highways Authority Of India",
+      "purchaserGroup": "Road Transportation",
+      "procurementSource": "EPROCURE",
+      "state": "Rajasthan",
+      "value": 1153200000,
+      "emd": 11532000,
+      "bidDeadline": "2027-02-15T05:30:00.000Z",
+      "postedAt": "2026-12-31T07:30:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Bridge Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/national-highways-authority-of-india/detail-563446f6-4951-4070-9f08-5d34bdac5adf",
       "matchedKeywords": []
     },
     {
@@ -16037,6 +16381,24 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "de417a33-5c3d-4a55-b92c-4109efdc5b73",
+      "refNo": "54 For FY 2026-2027",
+      "title": "Improvement Of Urban Road Infrastructure And Last Mile Connectivity To Metro Stations No. 5, 6, 7 And 8 In Hinjewadi, Tal Mulshi Dist, Pune",
+      "buyer": "Pune Metropolitan Region Development Authority",
+      "procurementSource": "EPROCURE",
+      "state": "Maharashtra",
+      "value": 1142303248,
+      "emd": 5711000,
+      "bidDeadline": "2027-01-21T12:20:00.000Z",
+      "postedAt": "2026-12-31T12:20:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Road Construction"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/pune-metropolitan-region-development-authority/detail-de417a33-5c3d-4a55-b92c-4109efdc5b73",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "b3e39e7c-f062-409e-a012-3e4da6dc8b6f",
       "refNo": "NGP/GAD/ALP/25/2026-27",
       "title": "Construction Of Road Including Bridge (length 17.30 Km) From Hidewada Phata Irpanar Pengunda To Odr 72 Road (vr-48 And 54 ) Chainage Km 0/00 To 7/800 And Pengunda Gongwada Nelgund Middapalli Kawande To State Border Road (o.d.r.72) Chainage Km 9/500 T",
@@ -16099,7 +16461,7 @@
       "state": "Gujarat",
       "value": 1134880352,
       "emd": 11348804,
-      "bidDeadline": "2027-01-02T12:30:00.000Z",
+      "bidDeadline": "2027-01-06T12:30:00.000Z",
       "postedAt": "2026-12-08T12:30:00.000Z",
       "sectorNames": [
         "Real Estate Service"
@@ -16224,7 +16586,7 @@
       "state": "Uttar Pradesh",
       "value": 1125000000,
       "emd": 11250000,
-      "bidDeadline": "2027-01-01T07:30:00.000Z",
+      "bidDeadline": "2027-01-04T07:30:00.000Z",
       "postedAt": "2026-12-16T12:45:00.000Z",
       "sectorNames": [
         "Solar Installation and Products",
@@ -16562,6 +16924,23 @@
       ],
       "detailUrl": "https://bidassist.com/global-tenders/command-area-development-authority/detail-c44cf10c-0791-4788-ba18-c9cf6db71073",
       "matchedKeywords": []
+    },
+    {
+      "tenderId": "31af8f9c-37b1-4dbe-aa23-dff8127857ce",
+      "refNo": "NHAI/13013/547/CO/26-27/EQ/ (1.641)/ Bandikui Jaipur Fee Plaza",
+      "title": "Engagement Of User Fee Agency Through E-quotation For 4-lane Greenfield Expressway Spur From Delhi-vadodara Greenfield Expressway Near Bandikui To Jaipur) In Bharatmala Pariyojana Phase-i In Rajasthan On Ham",
+      "buyer": "National Highways Authority Of India",
+      "purchaserGroup": "Road Transportation",
+      "procurementSource": "EPROCURE",
+      "state": "Delhi",
+      "value": 1098300000,
+      "bidDeadline": "2027-01-07T05:30:00.000Z",
+      "postedAt": "2026-12-31T12:30:00.000Z",
+      "sectorNames": [],
+      "detailUrl": "https://bidassist.com/global-tenders/national-highways-authority-of-india/detail-31af8f9c-37b1-4dbe-aa23-dff8127857ce",
+      "matchedKeywords": [
+        "expressway"
+      ]
     },
     {
       "tenderId": "5ed78375-22ae-441a-8868-fb19ead37def",
@@ -17067,6 +17446,21 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "b828530b-ca18-4f3d-972b-de8e9dbdcccc",
+      "refNo": "NHAI/13013/547/CO/26-27/EQ/ Padali FP/E236487/B2/N",
+      "title": "Engagement Of User Fee Collection Agency On The Basis Of E-quotation Through E-tender For Padali Fee Plaza At Km 44.600 At 4 Laning Of Tejajinagar To Balwara To Dhangaon Section Of Nh-347bg Under Bmpy Phase-i In Madhya Pradesh",
+      "buyer": "National Highways Authority Of India",
+      "purchaserGroup": "Road Transportation",
+      "procurementSource": "EPROCURE",
+      "state": "Madhya Pradesh",
+      "value": 1044000000,
+      "bidDeadline": "2027-01-06T05:30:00.000Z",
+      "postedAt": "2026-12-31T12:30:00.000Z",
+      "sectorNames": [],
+      "detailUrl": "https://bidassist.com/global-tenders/national-highways-authority-of-india/detail-b828530b-ca18-4f3d-972b-de8e9dbdcccc",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "b4cf745a-4966-430f-93c9-5d488833d968",
       "refNo": "GEM/2026/B/8047889",
       "title": "Category: Air Quality Monitoring Service - Outdoor Area; As Per Tender documents; As Per Tender Documents",
@@ -17180,7 +17574,7 @@
       "state": "Gujarat",
       "value": 1021002973.57,
       "emd": 0,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T14:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -17349,7 +17743,7 @@
       "state": "Gujarat",
       "value": 1003361604.49,
       "emd": 20100000,
-      "bidDeadline": "2027-01-01T10:30:00.000Z",
+      "bidDeadline": "2027-01-22T10:30:00.000Z",
       "postedAt": "2026-12-10T16:30:00.000Z",
       "sectorNames": [
         "Energy, Oil and Gas",
@@ -17380,6 +17774,26 @@
       "matchedKeywords": [
         "expressway"
       ]
+    },
+    {
+      "tenderId": "22bb5d6a-0876-43f4-94ab-618bc3168367",
+      "refNo": "06/ EE(Civil-SHP)/ Dharchula/ 2026-27",
+      "title": "Construction Of Civil Works Comprising The Trench Weir, Intake Including River Diversion Arrangements, Desilting Tank, Feeder Pipe, Tunnel, Surge Shaft And Powerhouse, Together With The Related Hydro-mechanical Works And The Detailed Design, Engineer",
+      "buyer": "Uttarakhand Jal Vidyut Nigam Limited",
+      "procurementSource": "EPROCURE",
+      "state": "Uttarakhand",
+      "value": 1001800000,
+      "emd": 12500000,
+      "bidDeadline": "2027-01-08T11:30:00.000Z",
+      "postedAt": "2026-12-08T12:30:00.000Z",
+      "sectorNames": [
+        "Civil And Construction",
+        "Irrigation Work",
+        "Excavation",
+        "Pipe Line Project"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/uttarakhand-jal-vidyut-nigam-limited/detail-22bb5d6a-0876-43f4-94ab-618bc3168367",
+      "matchedKeywords": []
     },
     {
       "tenderId": "57cf7828-984e-4b08-aafb-3ea6ae0cb443",
@@ -17422,21 +17836,58 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "f0f3e93b-c5d7-46fd-93c7-f606ed2b34d9",
-      "refNo": "38265134",
-      "title": "Improved High Tensile Tight Lock Centre Buffer Coupler",
-      "buyer": "Central Railway",
+      "tenderId": "76537219-b0ae-4025-9431-94c778d2d927",
+      "refNo": "56275048",
+      "title": "Tender For Running Contract For Supply Of 48 Fibre Armoured Optical Fibre Cable.",
+      "buyer": "South Western Railway",
       "purchaserGroup": "Railways",
       "procurementSource": "IREPS",
-      "state": "Maharashtra",
+      "state": "Karnataka",
       "value": 1000000000,
       "emd": 5000000,
-      "bidDeadline": "2027-01-29T05:30:00.000Z",
-      "postedAt": "2026-12-29T11:34:00.000Z",
+      "bidDeadline": "2027-01-28T05:00:00.000Z",
+      "postedAt": "2026-12-31T05:55:00.000Z",
+      "sectorNames": [
+        "Telecommunication Services"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/south-western-railway/detail-76537219-b0ae-4025-9431-94c778d2d927",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "aa3292c7-b425-404b-8f5c-3879f89c7fae",
+      "refNo": "0626RgCIPS",
+      "title": "Running Contract Of Different Types Of Smps Based Ips System",
+      "buyer": "East Central Railway",
+      "purchaserGroup": "Railways",
+      "procurementSource": "IREPS",
+      "state": "Bihar",
+      "value": 1000000000,
+      "emd": 5000000,
+      "bidDeadline": "2027-01-25T08:30:00.000Z",
+      "postedAt": "2026-12-31T06:05:00.000Z",
+      "sectorNames": [
+        "Electronics Equipment",
+        "Electrical and Electronics"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/east-central-railway/detail-aa3292c7-b425-404b-8f5c-3879f89c7fae",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "d6640e51-1649-481a-aae0-5f953b1710cf",
+      "refNo": "26265070C",
+      "title": "Thick Web Switch. Note:- Erc And Metal Liners/ Insulating Liners Are Not Required In Tws T-8780 & T-9775 As Mentioned Is Set Document & Requirement Of Pre Curved & Straight Tws As Per Attach Document.",
+      "buyer": "North Eastern Railway",
+      "purchaserGroup": "Railways",
+      "procurementSource": "IREPS",
+      "state": "Uttar Pradesh",
+      "value": 1000000000,
+      "emd": 5000000,
+      "bidDeadline": "2027-01-25T06:00:00.000Z",
+      "postedAt": "2026-12-29T06:25:00.000Z",
       "sectorNames": [
         "Machinery and Tools"
       ],
-      "detailUrl": "https://bidassist.com/global-tenders/central-railway/detail-f0f3e93b-c5d7-46fd-93c7-f606ed2b34d9",
+      "detailUrl": "https://bidassist.com/global-tenders/north-eastern-railway/detail-d6640e51-1649-481a-aae0-5f953b1710cf",
       "matchedKeywords": []
     },
     {
@@ -17500,21 +17951,21 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "d6640e51-1649-481a-aae0-5f953b1710cf",
-      "refNo": "26265070C",
-      "title": "Thick Web Switch. Note:- Erc And Metal Liners/ Insulating Liners Are Not Required In Tws T-8780 & T-9775 As Mentioned Is Set Document & Requirement Of Pre Curved & Straight Tws As Per Attach Document.",
-      "buyer": "North Eastern Railway",
+      "tenderId": "f0f3e93b-c5d7-46fd-93c7-f606ed2b34d9",
+      "refNo": "38265134",
+      "title": "Improved High Tensile Tight Lock Centre Buffer Coupler",
+      "buyer": "Central Railway",
       "purchaserGroup": "Railways",
       "procurementSource": "IREPS",
-      "state": "Uttar Pradesh",
+      "state": "Maharashtra",
       "value": 1000000000,
       "emd": 5000000,
-      "bidDeadline": "2027-01-25T06:00:00.000Z",
-      "postedAt": "2026-12-29T06:25:00.000Z",
+      "bidDeadline": "2027-01-29T05:30:00.000Z",
+      "postedAt": "2026-12-29T11:34:00.000Z",
       "sectorNames": [
         "Machinery and Tools"
       ],
-      "detailUrl": "https://bidassist.com/global-tenders/north-eastern-railway/detail-d6640e51-1649-481a-aae0-5f953b1710cf",
+      "detailUrl": "https://bidassist.com/global-tenders/central-railway/detail-f0f3e93b-c5d7-46fd-93c7-f606ed2b34d9",
       "matchedKeywords": []
     },
     {
@@ -17536,24 +17987,6 @@
       "matchedKeywords": []
     },
     {
-      "tenderId": "45daaf04-c513-48e3-90e7-f516df7699f0",
-      "refNo": "61260040A-RC",
-      "title": "18 Months Rate Contract For Supply Of Elastic Rail Clip(erc) Mk-v With Flat Toe For 60kg Uic/52kg Rail Sections Drg: (rdso) Rdso_t_5919_ Alt_2 Spec: (rdso) Irs/t-31-2025 Sixth Revision (or Latest Alteration, If Any).",
-      "buyer": "Northeast Frontier Railway",
-      "purchaserGroup": "Railways",
-      "procurementSource": "IREPS",
-      "state": "Assam",
-      "value": 1000000000,
-      "emd": 5000000,
-      "bidDeadline": "2027-01-20T09:30:00.000Z",
-      "postedAt": "2026-12-24T05:18:00.000Z",
-      "sectorNames": [
-        "Machinery and Tools"
-      ],
-      "detailUrl": "https://bidassist.com/global-tenders/northeast-frontier-railway/detail-45daaf04-c513-48e3-90e7-f516df7699f0",
-      "matchedKeywords": []
-    },
-    {
       "tenderId": "31ce9a10-4cd1-43e0-852d-1bf55259694a",
       "refNo": "08262571",
       "title": "Traction Electrics For Bi-ride (bengaluru Integrated Rail Infrastructure Development Enterprise Limited)",
@@ -17570,6 +18003,24 @@
         "Electrical and Electronics"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/integral-coach-factory/detail-31ce9a10-4cd1-43e0-852d-1bf55259694a",
+      "matchedKeywords": []
+    },
+    {
+      "tenderId": "45daaf04-c513-48e3-90e7-f516df7699f0",
+      "refNo": "61260040A-RC",
+      "title": "18 Months Rate Contract For Supply Of Elastic Rail Clip(erc) Mk-v With Flat Toe For 60kg Uic/52kg Rail Sections Drg: (rdso) Rdso_t_5919_ Alt_2 Spec: (rdso) Irs/t-31-2025 Sixth Revision (or Latest Alteration, If Any).",
+      "buyer": "Northeast Frontier Railway",
+      "purchaserGroup": "Railways",
+      "procurementSource": "IREPS",
+      "state": "Assam",
+      "value": 1000000000,
+      "emd": 5000000,
+      "bidDeadline": "2027-01-20T09:30:00.000Z",
+      "postedAt": "2026-12-24T05:18:00.000Z",
+      "sectorNames": [
+        "Machinery and Tools"
+      ],
+      "detailUrl": "https://bidassist.com/global-tenders/northeast-frontier-railway/detail-45daaf04-c513-48e3-90e7-f516df7699f0",
       "matchedKeywords": []
     },
     {
@@ -17708,7 +18159,7 @@
       "procurementSource": "NPROCURE",
       "state": "Gujarat",
       "value": 1000000000,
-      "bidDeadline": "2027-01-01T12:30:00.000Z",
+      "bidDeadline": "2027-01-08T12:30:00.000Z",
       "postedAt": "2026-12-10T18:30:00.000Z",
       "sectorNames": [
         "Civil And Construction",
@@ -18384,6 +18835,18 @@
       "matchedKeywords": []
     },
     {
+      "tenderId": "e32a63ed-943b-43a4-838f-1ff5a850df7b",
+      "refNo": "",
+      "title": "Alternative Fuelled Vehicles Dps",
+      "buyer": "Yorkshire Purchasing Organisation",
+      "value": 1000000000,
+      "bidDeadline": "2031-05-02T18:30:00.000Z",
+      "postedAt": "2021-03-08T18:30:00.000Z",
+      "sectorNames": [],
+      "detailUrl": "https://bidassist.com/global-tenders/yorkshire-purchasing-organisation/detail-e32a63ed-943b-43a4-838f-1ff5a850df7b",
+      "matchedKeywords": []
+    },
+    {
       "tenderId": "e977276f-3959-4f17-a60d-67828f0b746c",
       "refNo": "fdc103a5-070f-4b30-8c74-349bb13bc929",
       "title": "Ypo - 001066 Alternative Fuelled Vehicles Dps",
@@ -18395,18 +18858,6 @@
         "Energy, Oil and Gas"
       ],
       "detailUrl": "https://bidassist.com/global-tenders/yorkshire-purchasing-organisation/detail-e977276f-3959-4f17-a60d-67828f0b746c",
-      "matchedKeywords": []
-    },
-    {
-      "tenderId": "e32a63ed-943b-43a4-838f-1ff5a850df7b",
-      "refNo": "",
-      "title": "Alternative Fuelled Vehicles Dps",
-      "buyer": "Yorkshire Purchasing Organisation",
-      "value": 1000000000,
-      "bidDeadline": "2031-05-02T18:30:00.000Z",
-      "postedAt": "2021-03-08T18:30:00.000Z",
-      "sectorNames": [],
-      "detailUrl": "https://bidassist.com/global-tenders/yorkshire-purchasing-organisation/detail-e32a63ed-943b-43a4-838f-1ff5a850df7b",
       "matchedKeywords": []
     },
     {
