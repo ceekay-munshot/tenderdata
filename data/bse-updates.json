@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T22:03:51.521Z",
-  "durationMs": 450,
+  "fetchedAt": "2027-01-02T05:46:05.991Z",
+  "durationMs": 79,
   "window": {
     "daysBack": 30
   },
@@ -12,9 +12,34 @@
     "IRCON",
     "LT"
   ],
-  "successCount": 6,
-  "failureCount": 0,
-  "failures": [],
+  "successCount": 0,
+  "failureCount": 6,
+  "failures": [
+    {
+      "ticker": "BLS",
+      "error": "BSE responded 403"
+    },
+    {
+      "ticker": "BEL",
+      "error": "BSE responded 403"
+    },
+    {
+      "ticker": "HAL",
+      "error": "BSE responded 403"
+    },
+    {
+      "ticker": "RVNL",
+      "error": "BSE responded 403"
+    },
+    {
+      "ticker": "IRCON",
+      "error": "BSE responded 403"
+    },
+    {
+      "ticker": "LT",
+      "error": "BSE responded 403"
+    }
+  ],
   "counts": {
     "announcements": 0,
     "negative": 0,
